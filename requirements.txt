@@ -1,0 +1,6 @@
+httpx
+pydantic
+mypy
+mypy-django
+wemake-python-styleguide==0.19.2
+pytest
